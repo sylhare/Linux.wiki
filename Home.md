@@ -1,1 +1,1 @@
-Welcome to the Linux wiki! (lol)
+Welcome to the Linux wiki! (\o/)
