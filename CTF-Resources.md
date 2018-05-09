@@ -1,9 +1,20 @@
+
+# Tools
+
+https://github.com/StreisandEffect/streisand
+
+https://github.com/diafygi/acme-nosudo
+
+# Resources
+
 https://github.com/trailofbits/ctf
 https://trailofbits.github.io/ctf/
 
 https://github.com/ctfs/write-ups-2017
 
 http://resources.infosecinstitute.com/tools-of-trade-and-resources-to-prepare-in-a-hacker-ctf-competition-or-challenge/
+
+======
 
 CTF or Capture the Flag is a traditional competition or war game in any hacker conferences like DEFCON, ROOTCON, HITB and some hackathons. CTF games are usually categorized in the form of Attack and Defend Style, Exploit Development, Packet Capture Analysis, Web Hacking, Digital Puzzles, Cryptography, Stego, Reverse Engineering, Binary Analysis, Mobile Security, etc.
 
@@ -146,8 +157,3 @@ DEFT Linux – Digital Evidence & Forensics Toolkit Linux distribution
 
 =========
 
-# Tools
-
-https://github.com/StreisandEffect/streisand
-
-https://github.com/diafygi/acme-nosudo
